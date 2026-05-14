@@ -1,6 +1,6 @@
 # 🌸 Iris Çiçeği Sınıflandırma Web Uygulaması
 
-Bu proje, Makine Öğrenimi (Deep Learning) teknikleri kullanılarak eğitilen bir modelin, **FastAPI** ve **Docker** kullanılarak bir web ürününe dönüştürülmüş halidir. Kullanıcılar çiçek ölçümlerini girerek tür tahminini anlık olarak alabilirler.
+Bu proje, Deep Learning teknikleri kullanılarak eğitilen bir modelin, **FastAPI** ve **Docker** kullanılarak bir web ürününe dönüştürülmüş halidir. Kullanıcılar çiçek ölçümlerini girerek tür tahminini anlık olarak alabilirler.
 
 ## 🚀 Özellikler
 * **Deep Learning:** PyTorch ile eğitilmiş Iris sınıflandırma modeli.
