@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Iris Model Tahminleme </title>
+</head>>
+<body>
+<h1>Iris çiçeği tahmin paneli</h1>
+    <p>Lütfen Ölçümleri Giriniz:</p>
+<form action="tahmin_et" method="post">
+
+    <label>Sepal Lenght:</label><br>
+    <input type="number" step="0.1" name="SepalLengthCm" required><br><br>
+
+    <label>SepalWidthCm:</label><br>
+    <input type="number" step="0.1" name="SepalWidthCm" required><br><br>
+
+    <label>PetalLengthCm:</label><br>
+    <input type="number" step="0.1" name="PetalLengthCm" required><br><br>
+
+    <label>PetalWidthCm:</label><br>
+    <input type="number" step="0.1" name="PetalWidthCm" required><br><br>
+
+    <button type="submit">Tahmin Et</button>>
+</form>
+<hr>
+{% if sonuc %}
+        <div style="margin-top: 20px; padding: 15px; background-color: #f0f0f0; border-radius: 8px;">
+            <h2 style="color: #2c3e50;">Tahmin Sonucu:
+                <span style="color: #27ae60;">{{ sonuc }}</span>
+            </h2>
+        </div>
+    {% endif %}
+</body>
+</html>
